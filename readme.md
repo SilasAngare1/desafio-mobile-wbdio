@@ -345,7 +345,7 @@ text
 
 ## 👨‍💻 Autor
 
-**Silas Angare Pedroso de OliveiraS**
+**Silas Angare Pedroso de Oliveira**
 
 ---
 
